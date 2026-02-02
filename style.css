@@ -1,0 +1,28 @@
+body {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  text-align: center;
+  color: white;
+}
+
+button {
+  padding: 12px 28px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #ff2e63;
+  color: white;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.hidden {
+  display: none;
+}

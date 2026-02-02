@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- AUDIO SECTION -->
+    <div id="audioSection">
+      <h1>Hey you ❤️</h1>
+      <p>Tap below & listen carefully 🎧</p>
+      <button onclick="playAudio()">Play</button>
+
+      <audio id="loveAudio" src="valentine.mp3"></audio>
+    </div>
+
+    <!-- QUESTION SECTION -->
+    <div id="questionSection" class="hidden">
+      <h1 id="questionText"></h1>
+      <div class="buttons">
+        <button onclick="nextQuestion()">Yes 😍</button>
+        <button id="noBtn">No 🙈</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
